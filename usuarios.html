@@ -19,19 +19,70 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="./assest/css/styles.css" />
     <title>Mantenedor Usuarios</title>
   </head>
-  <body>
-    <header>
-      <h1>Usuarios</h1>
-    </header>
-    <main></main>
-    <footer>Derechos Reservados &copy; 2026</footer>
+  <body class="bg-light">
+    <main class="container vh-100 mt-4">
+      <div class="card mb-4" id="usuarios">
+        <div class="card-header">Usuarios</div>
+        <div class="card-body">
+          <form id="userForm">
+            <input type="hidden" id="userIndex" />
+            <div class="row">
+              <div class="col-md-4 mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input
+                  type="text"
+                  name="nombre"
+                  id="nombre"
+                  class="form-control"
+                />
+              </div>
+              <div class="col-md-4 mb-3">
+                <label for="correo" class="form-label">Correo</label>
+                <input
+                  type="email"
+                  name="correo"
+                  id="correo"
+                  class="form-control"
+                />
+              </div>
+              <div class="col-md-4 mb-3">
+                <label for="rol" class="form-label">Rol</label>
+                <select name="rol" id="rol" class="form-select">
+                  <option value="">Seleccione un rol</option>
+                  <option value="ADMIN">Administrador</option>
+                  <option value="USER">Usuario</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-success">Guardar</button>
+          </form>
+        </div>
+      </div>
+      <!-- Tabla -->
+      <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+          <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Rol</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="userTable"></tbody>
+      </table>
+    </main>
+    <footer class="text-center">Derechos Reservados &copy; 2026</footer>
     <!--BootStrap-->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
+    <script src="./assest/js/usuarios.js"></script>
   </body>
 </html>
