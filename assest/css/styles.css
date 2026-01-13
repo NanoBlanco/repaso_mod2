@@ -18,6 +18,10 @@ body {
     width: 100%;
 }
 
+#mensaje {
+    display: none;
+}
+
 .roboto-400 {
     font-family: "Roboto", sans-serif;
     font-optical-sizing: auto;
